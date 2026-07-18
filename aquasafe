@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AquaSafe Smart Bottle | Pure Water, Smart Living</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4fbff;
+color:#333;
+line-height:1.8;
+}
+
+header{
+height:100vh;
+background:linear-gradient(135deg,#0077B6,#00B4D8);
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+color:white;
+}
+
+.hero{
+max-width:900px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero h3{
+font-size:28px;
+margin-bottom:15px;
+font-weight:400;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.hero button{
+padding:15px 35px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+margin:10px;
+transition:.4s;
+}
+
+.hero button:hover{
+transform:translateY(-5px);
+}
+
+.buy{
+background:white;
+color:#0077B6;
+}
+
+.learn{
+background:transparent;
+color:white;
+border:2px solid white;
+}
+
+nav{
+position:sticky;
+top:0;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#0077B6;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#00B4D8;
+}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+color:#0077B6;
+margin-bottom:20px;
+}
+
+.subtitle{
+text-align:center;
+color:#666;
+margin-bottom:50px;
+}
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#0077B6;
+margin-bottom:15px;
+}
+
+.image{
+width:100%;
+height:320px;
+background:#d9eef8;
+border:3px dashed #0077B6;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:15px;
+margin:30px 0;
+font-size:24px;
+font-weight:bold;
+color:#0077B6;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:30px;
+}
+
+table th{
+background:#0077B6;
+color:white;
+padding:15px;
+}
+
+table td{
+padding:15px;
+text-align:center;
+border:1px solid #ddd;
+}
+
+.feature{
+display:flex;
+align-items:center;
+margin-bottom:18px;
+}
+
+.feature span{
+font-size:32px;
+margin-right:15px;
+}
+
+.highlight{
+background:#0077B6;
+color:white;
+padding:60px;
+border-radius:20px;
+text-align:center;
+margin-top:40px;
+}
+
+.highlight h2{
+margin-bottom:20px;
+font-size:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+.hero h3{
+font-size:22px;
+}
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+nav ul li{
+margin:8px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">AquaSafe</div>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#why">Why AquaSafe</a></li>
+
+<li><a href="#features">Features</a></li>
+
+<li><a href="#range">Products</a></li>
+
+<li><a href="#brands">Competitors</a></li>
+
+</ul>
+
+</nav>
+
+<header>
+
+<div class="hero">
+
+<h1>AquaSafe Smart Bottle</h1>
+
+<h3>Pure Water, Smart Living</h3>
+
+<p>
+
+An innovative reusable smart bottle with built-in purification,
+hydration reminder, temperature display and emergency QR code,
+designed to make clean drinking water accessible everywhere.
+
+</p>
+
+<button class="buy">Buy Now</button>
+
+<button class="learn">Learn More</button>
+
+</div>
+
+</header>
+
+<section id="about">
+
+<h2 class="title">About AquaSafe</h2>
+
+<p class="subtitle">
+
+Innovation • Health • Sustainability
+
+</p>
+
+<div class="image">
+
+YOUR PRODUCT IMAGE HERE
+
+</div>
+
+<p>
+
+AquaSafe Smart Bottle is an innovative reusable bottle developed to solve one of the most common daily problems—access to clean drinking water. Unlike ordinary bottles, AquaSafe includes a built-in water purification filter, digital temperature display, hydration reminder, and an emergency QR code for personal safety. The bottle is specially designed for students, professionals, travelers, athletes, and environmentally conscious consumers.
+
+The product is manufactured using food-grade stainless steel and BPA-free materials to ensure maximum safety and durability. AquaSafe promotes a healthier lifestyle while helping reduce the use of single-use plastic bottles. The brand believes technology should solve real-life problems in a simple, affordable, and sustainable manner.
+
+</p>
+
+</section>
+
+<section id="why">
+
+<h2 class="title">Why AquaSafe?</h2>
+
+<p class="subtitle">
+
+Why this product is different
+
+</p>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>Health Problem</h3>
+
+<p>
+
+Millions of people consume unsafe drinking water every day. AquaSafe purifies water before consumption, helping users stay healthy wherever they travel.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Hydration</h3>
+
+<p>
+
+People often forget to drink enough water. AquaSafe sends hydration reminders, encouraging healthier daily habits.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Environment</h3>
+
+<p>
+
+The reusable design significantly reduces plastic bottle waste, helping protect the environment for future generations.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Safety</h3>
+
+<p>
+
+The emergency QR code stores important medical and emergency contact information that can be accessed instantly during emergencies.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="highlight">
+
+<h2>
+
+One Bottle. Four Smart Solutions.
+
+</h2>
+
+<p>
+
+Purification • Hydration • Temperature Monitoring • Emergency Safety
+
+</p>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<h2 class="title">
+
+Product Features
+
+</h2>
+
+<p class="subtitle">
+
+Technology that makes everyday life smarter.
+
+</p>
+
+<div class="card-container">
+
+<div class="card">
+
+<div class="feature">
+
+<span>💧</span>
+
+<h3>Built-in Water Purifier</h3>
+
+</div>
+
+<p>
+
+Advanced filtration removes common impurities and improves water quality.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="feature">
+
+<span>⏰</span>
+
+<h3>Hydration Reminder</h3>
+
+</div>
+
+<p>
+
+Smart reminder helps users drink water regularly throughout the day.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="feature">
+
+<span>🌡️</span>
+
+<h3>Temperature Display</h3>
+
+</div>
+
+<p>
+
+Digital display shows the exact temperature of the water instantly.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="feature">
+
+<span>📱</span>
+
+<h3>Emergency QR Code</h3>
+
+</div>
+
+<p>
+
+Stores emergency contact details and medical information for quick access.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="feature">
+
+<span>♻️</span>
+
+<h3>Eco Friendly</h3>
+
+</div>
+
+<p>
+
+Reusable design reduces plastic waste and supports sustainable living.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="feature">
+
+<span>🔒</span>
+
+<h3>Leak Proof</h3>
+
+</div>
+
+<p>
+
+Premium sealing technology prevents leakage during travel and daily use.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="range">
+
+<h2 class="title">
+
+Our Product Range
+
+</h2>
+
+<p class="subtitle">
+
+A bottle for every lifestyle.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Model</th>
+
+<th>Capacity</th>
+
+<th>Suitable For</th>
+
+</tr>
+
+<tr>
+
+<td>Standard</td>
+
+<td>750 ml</td>
+
+<td>Daily Use</td>
+
+</tr>
+
+<tr>
+
+<td>Sports</td>
+
+<td>1 L</td>
+
+<td>Gym & Athletes</td>
+
+</tr>
+
+<tr>
+
+<td>Travel</td>
+
+<td>1.5 L</td>
+
+<td>Travellers</td>
+
+</tr>
+
+<tr>
+
+<td>Kids</td>
+
+<td>500 ml</td>
+
+<td>School Students</td>
+
+</tr>
+
+<tr>
+
+<td>Premium</td>
+
+<td>750 ml</td>
+
+<td>Professionals</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section id="brands">
+
+<h2 class="title">
+
+Competitive Brands
+
+</h2>
+
+<p class="subtitle">
+
+Understanding our competition.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Brand</th>
+
+<th>Strength</th>
+
+<th>Weakness</th>
+
+</tr>
+
+<tr>
+
+<td>Milton</td>
+
+<td>Affordable insulated bottles</td>
+
+<td>No smart features</td>
+
+</tr>
+
+<tr>
+
+<td>Cello</td>
+
+<td>Daily household bottles</td>
+
+<td>No purification</td>
+
+</tr>
+
+<tr>
+
+<td>Borosil</td>
+
+<td>Premium quality</td>
+
+<td>High price</td>
+
+</tr>
+
+<tr>
+
+<td>Thermos</td>
+
+<td>Excellent insulation</td>
+
+<td>No smart technology</td>
+
+</tr>
+
+<tr>
+
+<td>Hydro Flask</td>
+
+<td>Luxury insulated bottles</td>
+
+<td>Very expensive</td>
+
+</tr>
+
+<tr>
+
+<td><b>AquaSafe</b></td>
+
+<td><b>Purifier + Hydration Reminder + QR + Display</b></td>
+
+<td><b>Filter replacement required</b></td>
+
+</tr>
+
+</table>
+<section>
+
+<h2 class="title">
+
+Competitor Comparison
+
+</h2>
+
+<p class="subtitle">
+
+How AquaSafe stands ahead of existing brands.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Features</th>
+
+<th>AquaSafe</th>
+
+<th>Milton</th>
+
+<th>Cello</th>
+
+<th>Borosil</th>
+
+<th>Thermos</th>
+
+</tr>
+
+<tr>
+
+<td>Water Purifier</td>
+
+<td>✔</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+</tr>
+
+<tr>
+
+<td>Hydration Reminder</td>
+
+<td>✔</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+</tr>
+
+<tr>
+
+<td>Temperature Display</td>
+
+<td>✔</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+</tr>
+
+<tr>
+
+<td>Emergency QR</td>
+
+<td>✔</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+<td>✖</td>
+
+</tr>
+
+<tr>
+
+<td>Reusable</td>
+
+<td>✔</td>
+
+<td>✔</td>
+
+<td>✔</td>
+
+<td>✔</td>
+
+<td>✔</td>
+
+</tr>
+
+<tr>
+
+<td>Eco Friendly</td>
+
+<td>✔</td>
+
+<td>✔</td>
+
+<td>✔</td>
+
+<td>✔</td>
+
+<td>✔</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Brand Details
+
+</h2>
+
+<p class="subtitle">
+
+Building trust through innovation.
+
+</p>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>Vision</h3>
+
+<p>
+
+To become India's most trusted smart hydration brand by providing innovative, sustainable and affordable drinking solutions that improve health and reduce plastic pollution.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Mission</h3>
+
+<p>
+
+To manufacture high-quality smart bottles that combine technology, safety and sustainability while making clean drinking water accessible everywhere.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Core Values</h3>
+
+<p>
+
+Innovation, Customer Satisfaction, Environmental Responsibility, Product Quality, Transparency and Continuous Improvement.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="image">
+
+PLACE YOUR LOGO HERE
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+SWOT Analysis
+
+</h2>
+
+<p class="subtitle">
+
+Business analysis of AquaSafe.
+
+</p>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>Strengths</h3>
+
+<ul>
+
+<li>Unique smart features</li>
+
+<li>Eco-friendly product</li>
+
+<li>Premium quality</li>
+
+<li>Strong USP</li>
+
+<li>Health focused innovation</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Weaknesses</h3>
+
+<ul>
+
+<li>Higher production cost</li>
+
+<li>Battery charging required</li>
+
+<li>Filter replacement needed</li>
+
+<li>Higher initial price</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Opportunities</h3>
+
+<ul>
+
+<li>Growing fitness industry</li>
+
+<li>Increasing environmental awareness</li>
+
+<li>Corporate gifting</li>
+
+<li>Export opportunities</li>
+
+<li>School & college market</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Threats</h3>
+
+<ul>
+
+<li>Cheap duplicate products</li>
+
+<li>Established brands</li>
+
+<li>Rapid technological changes</li>
+
+<li>Changing customer preferences</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Pricing Strategy
+
+</h2>
+
+<p class="subtitle">
+
+Affordable pricing with premium value.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Model</th>
+
+<th>Capacity</th>
+
+<th>Price</th>
+
+</tr>
+
+<tr>
+
+<td>Kids</td>
+
+<td>500 ml</td>
+
+<td>₹899</td>
+
+</tr>
+
+<tr>
+
+<td>Standard</td>
+
+<td>750 ml</td>
+
+<td>₹999</td>
+
+</tr>
+
+<tr>
+
+<td>Sports</td>
+
+<td>1 L</td>
+
+<td>₹1299</td>
+
+</tr>
+
+<tr>
+
+<td>Travel</td>
+
+<td>1.5 L</td>
+
+<td>₹1499</td>
+
+</tr>
+
+<tr>
+
+<td>Premium</td>
+
+<td>750 ml</td>
+
+<td>₹1999</td>
+
+</tr>
+
+</table>
+
+<p style="margin-top:30px;">
+
+AquaSafe follows a value-based pricing strategy. Although the product contains advanced technology, the prices are designed to remain affordable for students, professionals and families. The customer receives multiple smart features in one product, making it more economical than purchasing separate purification and hydration devices.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Unique Selling Proposition (USP)
+
+</h2>
+
+<div class="highlight">
+
+<h2>
+
+India's First Smart Bottle with
+
+Purifier + Hydration Reminder +
+
+Temperature Display + Emergency QR
+
+</h2>
+
+<p>
+
+Unlike traditional bottles, AquaSafe combines four essential smart features into a single reusable bottle. This makes it a health companion rather than just a water bottle. It saves money, improves health, protects the environment and enhances personal safety, giving customers exceptional value.
+
+</p>
+
+</div>
+
+</section>
+<section>
+
+<h2 class="title">
+
+Cost Efficiency
+
+</h2>
+
+<p class="subtitle">
+
+Maximum value with minimum long-term cost.
+
+</p>
+
+<p>
+
+Although AquaSafe Smart Bottle has a slightly higher purchase price than ordinary bottles, it offers excellent long-term savings. Users no longer need to buy bottled drinking water regularly because the built-in purifier provides safe water wherever they go. The reusable design reduces plastic waste while saving money. Durable stainless steel construction ensures a long product life with minimal maintenance. Bulk manufacturing and efficient supply chain management help lower production costs, allowing AquaSafe to maintain competitive pricing while delivering premium quality and smart technology.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Social Message
+
+</h2>
+
+<div class="highlight">
+
+<h2>
+
+Stay Hydrated • Stay Healthy • Save The Planet
+
+</h2>
+
+<p>
+
+Every AquaSafe Smart Bottle helps reduce hundreds of disposable plastic bottles every year. Our mission is to promote healthy hydration habits while protecting the environment. Small daily choices create a cleaner and greener future for everyone.
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Packaging
+
+</h2>
+
+<p class="subtitle">
+
+Premium protection with eco-friendly materials.
+
+</p>
+
+<div class="image">
+
+PACKAGING IMAGE HERE
+
+</div>
+
+<p>
+
+AquaSafe Smart Bottle is packed inside a recyclable premium cardboard box using eco-friendly printing inks. The package displays the company logo, product name, key features, instructions, QR code, barcode, warranty details and customer support information. The bottle is protected with molded paper inserts that prevent damage during transportation. The packaging is attractive, lightweight and completely recyclable, reflecting the company's commitment towards sustainability and premium customer experience.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Cost Structure
+
+</h2>
+
+<p class="subtitle">
+
+Estimated production cost distribution.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Category</th>
+
+<th>Percentage</th>
+
+</tr>
+
+<tr>
+
+<td>Raw Materials</td>
+
+<td>40%</td>
+
+</tr>
+
+<tr>
+
+<td>Manufacturing</td>
+
+<td>20%</td>
+
+</tr>
+
+<tr>
+
+<td>Packaging</td>
+
+<td>10%</td>
+
+</tr>
+
+<tr>
+
+<td>Marketing</td>
+
+<td>10%</td>
+
+</tr>
+
+<tr>
+
+<td>Transportation</td>
+
+<td>8%</td>
+
+</tr>
+
+<tr>
+
+<td>Warehousing</td>
+
+<td>5%</td>
+
+</tr>
+
+<tr>
+
+<td>Research & Development</td>
+
+<td>7%</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Labeling
+
+</h2>
+
+<div class="image">
+
+PRODUCT LABEL HERE
+
+</div>
+
+<p>
+
+Each AquaSafe bottle contains a professionally designed label displaying the brand logo, product name, manufacturing date, expiry of filter, MRP, batch number, barcode, emergency QR code, recycling symbol, usage instructions and customer care details. The label is waterproof, durable and easy to read, helping customers quickly understand the product while strengthening the company's brand identity.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Permission & Legal Requirements
+
+</h2>
+
+<p>
+
+Before entering the market, AquaSafe requires Business Registration, GST Registration, Trademark Registration for the brand name and logo, Food Grade Material Certification, BIS quality standards (where applicable), environmental compliance and all necessary manufacturing approvals. These permissions ensure customer safety, product quality and legal business operations.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Transportation
+
+</h2>
+
+<p>
+
+Finished products are transported safely from the manufacturing unit to warehouses and distributors through reliable road logistics. Strong packaging prevents damage during transit. GPS tracking, efficient route planning and trusted logistics partners help ensure timely delivery across India while reducing transportation costs and maintaining customer satisfaction.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Channel of Distribution
+
+</h2>
+
+<div class="image">
+
+FACTORY → WAREHOUSE → DISTRIBUTOR → RETAILER → CUSTOMER
+
+</div>
+
+<p>
+
+AquaSafe follows both direct and indirect distribution channels. Customers can purchase directly from the company's official website or through online marketplaces. Offline sales take place through distributors, supermarkets, sports stores, gift shops and retail outlets. This multi-channel strategy increases product availability and customer convenience.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Warehousing
+
+</h2>
+
+<p>
+
+Products are stored in clean, organized warehouses equipped with inventory management systems. Proper storage prevents damage, maintains quality and ensures quick dispatch whenever customer orders are received. Efficient warehousing improves supply chain performance, reduces stock shortages and supports smooth business operations.
+
+</p>
+
+</section>
+<section>
+
+<h2 class="title">
+
+Ways of Promotion
+
+</h2>
+
+<p class="subtitle">
+
+Marketing strategies to build a strong brand presence.
+
+</p>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>📱 Social Media Marketing</h3>
+
+<p>
+
+AquaSafe will actively promote its products on Instagram, Facebook, YouTube, LinkedIn and X (Twitter). Regular posts, product demonstrations, customer testimonials, fitness tips and sustainability campaigns will increase customer engagement and brand awareness.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🎥 Influencer Marketing</h3>
+
+<p>
+
+Fitness trainers, travel vloggers, doctors, athletes and environmental influencers will collaborate with AquaSafe to demonstrate the product's real-life benefits and increase customer trust.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🏫 Events & Exhibitions</h3>
+
+<p>
+
+Participation in business expos, trade fairs, marathons, gym events, schools, colleges and environmental campaigns will allow customers to experience the product through live demonstrations.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🎁 Promotional Offers</h3>
+
+<p>
+
+Launch discounts, combo packs, festive offers, referral rewards, cashback coupons and student discounts will encourage first-time purchases and customer loyalty.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🌐 Digital Advertising</h3>
+
+<p>
+
+Google Ads, Facebook Ads, Instagram Ads, YouTube Ads and Search Engine Optimization (SEO) will help AquaSafe reach customers across India and improve online visibility.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🤝 Corporate Partnerships</h3>
+
+<p>
+
+The company will collaborate with schools, colleges, gyms, offices, hospitals and NGOs to promote AquaSafe as a healthy and sustainable hydration solution.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">
+
+Contact Us
+
+</h2>
+
+<p class="subtitle">
+
+We'd love to hear from you.
+
+</p>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>📍 Address</h3>
+
+<p>
+
+AquaSafe Pvt. Ltd.<br>
+
+Kolkata, West Bengal, India
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📞 Phone</h3>
+
+<p>
+
++91 98765 43210
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>✉ Email</h3>
+
+<p>
+
+support@aquasafe.in
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🌐 Website</h3>
+
+<p>
+
+www.aquasafe.in
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Conclusion
+
+</h2>
+
+<p>
+
+AquaSafe Smart Bottle is an innovative business idea that combines health, technology and sustainability into one practical product. Its built-in purifier, hydration reminder, temperature display and emergency QR code make it much more than an ordinary water bottle. The product addresses real-world problems while encouraging healthier lifestyles and reducing plastic pollution. Through effective branding, competitive pricing, eco-friendly packaging, efficient distribution and modern promotional strategies, AquaSafe has the potential to become a trusted smart hydration brand. This entrepreneurship project demonstrates how innovation can create value for customers while contributing positively to society and the environment.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">
+
+Bibliography
+
+</h2>
+
+<ul style="margin-left:25px;line-height:2;">
+
+<li>NCERT Entrepreneurship Textbook (Class XI & XII)</li>
+
+<li>CBSE Entrepreneurship Project Guidelines</li>
+
+<li>Business Studies Reference Books</li>
+
+<li>Research Articles on Smart Water Bottle Technology</li>
+
+<li>Marketing and Branding Case Studies</li>
+
+<li>Consumer Behaviour Research Reports</li>
+
+<li>Articles on Sustainable Packaging and Eco-friendly Products</li>
+
+<li>General business and entrepreneurship resources</li>
+
+</ul>
+
+</section>
+
+<footer style="background:#0077B6;color:white;text-align:center;padding:40px 20px;">
+
+<h2>AquaSafe Smart Bottle</h2>
+
+<p style="margin-top:10px;">
+
+Pure Water, Smart Living
+
+</p>
+
+<p style="margin-top:15px;">
+
+© 2026 AquaSafe Pvt. Ltd. | Entrepreneurship Project
+
+</p>
+
+<p style="margin-top:10px;font-size:14px;opacity:.9;">
+
+Designed for Educational Purposes | Sustainable • Innovative • Smart
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
